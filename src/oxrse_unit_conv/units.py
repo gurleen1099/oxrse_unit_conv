@@ -15,6 +15,8 @@ km = kilometer
 mile = Unit(name='mile', abbr='mile', si=meter, to_si_fun=lambda n: n * 1_609.344)
 
 # meter_sq
+meter_squared = Unit(name='meter squared', abbr='m2', si=meter, to_si_fun=lambda n: n)
+m2 = meter_squared 
 
 # meter_cu
 
